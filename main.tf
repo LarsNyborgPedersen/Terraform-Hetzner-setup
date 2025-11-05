@@ -13,7 +13,7 @@ provider "hcloud" {
 
 # SSH Key
 resource "hcloud_ssh_key" "lars" {
-  name       = "lars-ed25519-private"
+  name       = "lars-ed25519"
   public_key = file(var.ssh_pub_key_path)
   labels     = var.labels
 }
